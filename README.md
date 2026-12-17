@@ -1,109 +1,95 @@
-# 👋 Hi, I'm Amanpreet Singh  
-### **Senior Mobile Application Developer | 9+ Years of Experience | Android, Kotlin, Jetpack Compose, Flutter, Dart, Clean Architecture & Firebase**
 
-Passionate Mobile Engineer with **9 years of Android experience** (Kotlin, Jetpack Compose, Java) and **3 years in Flutter**, building scalable, high-performance applications for Android & iOS. I specialize in creating clean, maintainable architectures, modern UIs, and robust backend integrations.
+# 👋 Hi, I'm Amanpreet Singh
+
+### Senior Android & Flutter Developer
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+Senior Mobile Application Developer with 9+ years of 
+professional experience, including 3+ years in Flutter.
+
+I specialize in building scalable, maintainable and 
+high-performance mobile applications for Android and iOS.
 
 ---
 
 ## 🚀 About Me
 
-- 🔹 9+ years in **Native Android Development (Kotlin, Java)**
-- 🔹 3+ years in **Flutter (Cross-Platform)**
-- 🔹 Strong in **Jetpack Compose, MVVM, Hilt, Coroutines**
-- 🔹 Experience with **CI/CD (GitHub Actions), Firebase, REST APIs**
-- 🔹 Focus on performance, stability & modern app architecture
-- 🔹 Improved app startup time by **35%** and reduced crash rate by **25%**
+- 9+ years of professional mobile development experience.
+- 3+ years of Flutter development experience.
+- Production experience with Kotlin and Jetpack Compose.
+- Experience managing a team of 4–5 developers.
+- Bluetooth/BLE and wearable device integration.
+- Android and iOS application development and releases.
+- Passionate about clean code and modern mobile architecture.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Expertise
 
-### **Languages**
-- Kotlin • Java • Dart • C++
-
-### **Frameworks & Tools**
-- Jetpack Compose • Android SDK • Flutter  
-- Hilt • Coroutines • Retrofit • Firebase  
-- GitHub Actions • REST APIs • SQLite  
-- Play Store Deployment • CI/CD Pipelines
-
-### **Architectures**
-- MVVM • Clean Architecture  
-- Repository Pattern  
-- Dependency Injection
-
----
-
-## 📱 Key Projects
-
-### **Playfit Smartwatch App (Kotlin + Jetpack Compose)**
-Activity tracking app (steps, heart rate, SpO2) with Bluetooth data sync.
-
-### **Child Journal – Childcare Management (Kotlin)**
-Teacher-to-parent communication & child activity tracking app.
-
-### **CPW CRM (Flutter)**
-CRM + attendance + PO management app for back-office operations.
-
-### **Malwa Radio (Flutter)**
-Streaming radio application with client profile linking.
-
-### **Foodies – Food Truck Locator (Kotlin)**
-Customer app for discovering food trucks using GPS & proximity alerts.
-
-### **Vendor Food Truck App (Kotlin)**
-Vendor-side app with marketing tools, notifications & live location sharing.
-
-### **Omstars (Kotlin, Java)**
-Yoga + meditation streaming platform with premium video content.
+| Category | Technologies |
+|---|---|
+| Languages | Kotlin, Java, Dart, C++ |
+| Native Android | Android SDK, Jetpack Compose, Android NDK |
+| Cross-Platform | Flutter |
+| State Management | Provider, Riverpod |
+| Architecture | MVVM, Clean Architecture, Repository Pattern |
+| Dependency Injection | Hilt |
+| Asynchronous Programming | Coroutines, Flow |
+| Local Database | Room, SQLite |
+| Background Processing | WorkManager |
+| Networking | Retrofit, REST APIs, JSON |
+| Cloud Services | Firebase Auth, Firestore, FCM |
+| Integrations | Stripe, Bluetooth/BLE, GPS |
+| Development Tools | Android Studio, Git, GitHub, CI/CD |
 
 ---
 
-## 🧑‍💼 Experience
-Sr. Mobile Application Developer - Seraphic info Solution (December 2025 – Present)
-- Developed and maintained multi-platform apps in Flutter and Kotlin.
-- Built a scalable Android application with Jetpack Compose, Kotlin, and StateFlow (CRM).
-- Collaborated directly with clients, managed requirements & deadlines.
+## 📱 Selected Projects
 
-### ** Sr. Mobile Application Developer - Smart Click, Mohali (July 2025 – December 2025)
-- Developed and maintained multi-platform apps in Flutter and Kotlin.
-- Integrated Stripe, Firebase Auth, and real-time Firestore data.
-- Built modern declarative UIs with Jetpack Compose.
+### LifePilot AI
+AI-powered personal assistant built with Flutter,
+Riverpod, Firebase and Gemini AI.
 
-### **Freelance Mobile Application Developer (Android + Flutter)  –  (Oct 2022– May2025)**
-- Built multi-platform apps using Kotlin + Flutter
-- Integrated Stripe, Firebase Auth, Firestore live updates
-- Modern UI with Jetpack Compose
-- Reduced crash rate & improved performance significantly
+### Playfit Smartwatch
+Bluetooth-enabled wearable application with fitness
+and health activity tracking.
 
-### **Sr. Android Developer – Wegile Pvt Ltd (2018–2022)**
-- Led Android app development using MVVM + Hilt
-- Mentored junior developers, ensured code quality
-- Implemented analytics, push notifications & background sync
+### Flutter Food Delivery App
+Food ordering application featuring cart management,
+favourites and payment method selection.
 
-### **Android Developer – Macrew Technologies (2017–2018)**
-- Delivered client apps with API integrations & enhanced performance
+[View Repository](https://github.com/AmanpreetYatin/fooddeliveryapp)
+
+### Doggity
+Flutter-based pet-sitting application with Firebase
+and Stripe payment integration.
 
 ---
 
-## 🎓 Education
-- **MCA** – GNDU Regional Campus, Mukandpur  
-- **BCA** – DAV College, Amritsar
+## 🌱 Currently Exploring
+
+- Kotlin Multiplatform (KMP)
+- Artificial Intelligence
+- Python
+- Advanced Mobile Application Architecture
 
 ---
 
-## 🏅 Certifications
-- Android Industrial Training  
-- National-Level Indoor Cricket Player (Leadership & Teamwork)
+## 💼 Open to Opportunities
+
+- Senior Android Developer
+- Senior Flutter Developer
+- Senior Mobile Software Engineer
+- Remote and Hybrid Opportunities
 
 ---
 
-## 📫 Connect With Me
+## 🤝 Connect With Me
 
-- **GitHub:** https://github.com/AmanpreetYatin  
-- **LinkedIn:** https://www.linkedin.com/in/amanpreet-singh-b2100966  
-- **Email:** amanpreetyatin@gmail.com  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanpreet-singh-b2100966)
 
----
-
-### ⭐ If you like my work, consider giving a star to my repositories!
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmanpreetYatin)
