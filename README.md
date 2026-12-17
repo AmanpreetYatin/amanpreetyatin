@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Amanpreet Singh  
-### **Sr. Mobile Engineer | Android (Kotlin/Compose) & Flutter Developer**
+### **Senior Mobile Application Developer | 9+ Years of Experience | Android, Kotlin, Jetpack Compose, Flutter, Dart, Clean Architecture & Firebase**
 
 Passionate Mobile Engineer with **9 years of Android experience** (Kotlin, Jetpack Compose, Java) and **3 years in Flutter**, building scalable, high-performance applications for Android & iOS. I specialize in creating clean, maintainable architectures, modern UIs, and robust backend integrations.
 
